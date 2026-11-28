@@ -162,6 +162,11 @@ public class Cracker {
         return true;
     }
 
+    /**
+     * This method tells you whether or not there are duplicates of a given username
+     * @param username is the username you are adding
+     * @return a boolean telling you whether or not the given username is valid
+     */
     private boolean validUsername(String username) {
         for (int i = 0; i < profiles.size(); i++) {
             Profile p = profiles.get(i);
@@ -172,6 +177,11 @@ public class Cracker {
         return true;
     }
 
+    /**
+     * Renames a username of a given profile object
+     * @param olderUsername is the olderUsername of the profile object you want to swap the username of
+     * @param newUsername is the new username you want to change that profile object to
+     */
     public void rename(String olderUsername, String newUsername) {
         if (!validUsername(newUsername)) {
             throw new IllegalArgumentException();
