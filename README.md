@@ -2,10 +2,6 @@
 
 **walkerHash** is a small, self-contained Java command-line program that demonstrates how password hashing and password *cracking* work. You create accounts with passwords, the program stores only the **SHA-256 hash** of each password (never the plaintext), and you then try to recover those passwords from the hashes alone using two classic techniques: a **dictionary attack** and a **brute-force attack**.
 
-It was written as a computer-science homework project (`Homework12`) and is meant for **learning and experimentation**, not for attacking real systems.
-
-> ⚠️ **Educational use only.** walkerHash only cracks hashes for accounts you create inside the program during the same session. It is a teaching tool for understanding why weak passwords and fast, unsalted hashes are dangerous. Do not use it, or the ideas in it, against accounts or systems you do not own or have explicit permission to test.
-
 ---
 
 ## Table of contents
@@ -162,4 +158,4 @@ Released under the [MIT License](LICENSE) &copy; 2026 Lucas Walker. You are free
 
 ---
 
-*Author: Lucas Walker — AT CS, Homework #12.*
+*Author: Lucas Walker.*
