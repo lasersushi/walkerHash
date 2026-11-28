@@ -25,7 +25,7 @@ public class Homework12 {
                                                            // an
                                                            // IllegalArgument excpetion. The catch statment makes it
                                                            // look friendly
-                        if (e.getMessage().equals("Invalid password")) {
+                        if (e.getMessage().equals("Invalid password")) {    // Determines whether or not it is an issue with password or username
                             System.out.println("Illegal input of password. Legal Inputs are the following: "
                                     + Cracker.alphabet + "\n");
                             helpMessage();
@@ -71,7 +71,8 @@ public class Homework12 {
                 if (sep.length == 3) {
                     try {
                         cracker.rename(sep[1], sep[2]);
-                    } catch (IllegalArgumentException e) {
+                    } catch (IllegalArgumentException e) { // Throws a new IllegalArgumentException if the username is a
+                                                           // duplicate, try catch turns it into a friendly message
                         System.out.println("Username already taken\n");
                         helpMessage();
                     }
