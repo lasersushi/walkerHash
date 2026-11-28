@@ -25,7 +25,8 @@ public class Homework12 {
                                                            // an
                                                            // IllegalArgument excpetion. The catch statment makes it
                                                            // look friendly
-                        if (e.getMessage().equals("Invalid password")) {    // Determines whether or not it is an issue with password or username
+                        if (e.getMessage().equals("Invalid password")) { // Determines whether or not it is an issue
+                                                                         // with password or username
                             System.out.println("Illegal input of password. Legal Inputs are the following: "
                                     + Cracker.alphabet + "\n");
                             helpMessage();
