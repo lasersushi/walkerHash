@@ -158,7 +158,7 @@ walkerHash/
 
 ## License
 
-No license has been specified for this project. Unless a license is added, all rights are reserved by the author. If you intend to reuse this code, please ask the author first.
+Released under the [MIT License](LICENSE) &copy; 2026 Lucas Walker. You are free to use, modify, and distribute this software, including commercially, provided you keep the copyright and license notice. The software is provided "as is", without warranty of any kind.
 
 ---
 
